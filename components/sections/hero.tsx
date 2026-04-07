@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useRef, useCallback } from "react";
+import { useEffect, useState, useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
 import { MagneticButton } from "@/components/magnetic-button";
@@ -319,10 +319,10 @@ export function Hero() {
 
       <motion.div
         style={{ y, opacity }}
-        className="relative z-10 max-w-[1800px] mx-auto px-6 md:px-12 lg:px-20 py-20 w-full"
+        className="relative z-10 max-w-[1800px] mx-auto px-6 md:px-12 lg:px-20 pt-28 pb-24 w-full"
       >
         {/* LEFT ALIGNED content */}
-        <div className="max-w-2xl lg:max-w-[48vw] space-y-8">
+        <div className="max-w-2xl lg:max-w-[48vw] space-y-6 md:space-y-8">
           <BlurFade delay={0.1} inView>
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/[0.08] bg-white/[0.02]">
               <span className="relative flex h-2 w-2">
@@ -398,22 +398,22 @@ export function Hero() {
             </div>
           </BlurFade>
 
-          {/* Stats — clean horizontal layout, no boxes */}
+          {/* Stats */}
           <BlurFade delay={0.8} inView>
-            <div className="flex items-end gap-0 pt-4">
+            <div className="flex items-end gap-0 pt-2">
               {stats.map((stat, i) => (
                 <div key={stat.label} className="flex items-end">
-                  <div className="px-5 md:px-8">
-                    <p className="text-4xl md:text-5xl font-bold text-[#e5e5e5] leading-none">
-                      <NumberTicker value={stat.value} className="text-4xl md:text-5xl font-bold text-[#e5e5e5]" />
-                      <span className="text-3xl md:text-4xl">{stat.suffix}</span>
+                  <div className="px-3 sm:px-5 md:px-7">
+                    <p className="whitespace-nowrap text-2xl sm:text-3xl md:text-4xl font-bold text-[#e5e5e5] leading-none">
+                      <NumberTicker value={stat.value} className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#e5e5e5]" />
+                      <span className="text-xl sm:text-2xl md:text-3xl">{stat.suffix}</span>
                     </p>
-                    <p className="text-xs md:text-sm text-[#555] mt-2 uppercase tracking-wider">
+                    <p className="text-[10px] sm:text-xs text-[#555] mt-1.5 uppercase tracking-wider whitespace-nowrap">
                       {stat.label}
                     </p>
                   </div>
                   {i < stats.length - 1 && (
-                    <div className="w-px h-14 bg-white/[0.08]" />
+                    <div className="w-px h-10 md:h-14 bg-white/8 shrink-0" />
                   )}
                 </div>
               ))}
@@ -425,7 +425,7 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2, duration: 0.8 }}
-          className="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3"
+          className="hidden md:flex absolute bottom-10 left-1/2 -translate-x-1/2 flex-col items-center gap-3"
         >
           <span className="text-xs text-[#444] uppercase tracking-widest">Scroll</span>
           <motion.div
