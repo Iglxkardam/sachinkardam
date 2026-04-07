@@ -1,0 +1,20 @@
+{"timestamp":"00:00:01.549","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:04.596","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:06.875","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:07.829","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:07.829","source":"Browser","level":"WARN","message":"Backpack couldn't override `window.ethereum`."}
+{"timestamp":"00:00:07.829","source":"Browser","level":"LOG","message":"✅ Bitcoin provider initialized successfully"}
+{"timestamp":"00:00:07.850","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mBackpack couldn't override `window.ethereum`.\\u001b[39m\" \"\\u001b[2m(chrome-extension://aflkmfhebedbjioipglgcbcmnbpgliof/injected.js:1:7331243)\\u001b[22m\""}
+{"timestamp":"00:00:07.850","source":"Browser","level":"WARN","message":"\u001b[33mBackpack couldn't override `window.ethereum`.\u001b[39m"}
+{"timestamp":"00:00:08.094","source":"Browser","level":"DEBUG","message":"Provider initialization - wallet not connected"}
+{"timestamp":"00:00:08.509","source":"Browser","level":"WARN","message":"Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly."}
+{"timestamp":"00:00:08.551","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mPlease ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.\\u001b[39m\" \"\\u001b[2m(<anonymous>)\\u001b[22m\""}
+{"timestamp":"00:00:08.552","source":"Browser","level":"WARN","message":"\u001b[33mPlease ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.\u001b[39m"}
+{"timestamp":"00:00:46.221","source":"Server","level":"LOG","message":"✓ Compiled in 379ms"}
+{"timestamp":"00:02:29.297","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mPlease ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.\\u001b[39m\" \"\\u001b[2m(<anonymous>)\\u001b[22m\""}
+{"timestamp":"00:02:29.297","source":"Browser","level":"WARN","message":"\u001b[33mPlease ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.\u001b[39m"}
+{"timestamp":"00:02:29.297","source":"Browser","level":"WARN","message":"Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly."}
+{"timestamp":"00:02:33.334","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:02:33.853","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mPlease ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.\\u001b[39m\" \"\\u001b[2m(<anonymous>)\\u001b[22m\""}
+{"timestamp":"00:02:33.853","source":"Browser","level":"WARN","message":"\u001b[33mPlease ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.\u001b[39m"}
+{"timestamp":"00:02:33.853","source":"Browser","level":"WARN","message":"Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly."}
