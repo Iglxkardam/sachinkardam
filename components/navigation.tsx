@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, FileText } from "lucide-react";
+import Link from "next/link";
 import { MagneticButton } from "@/components/magnetic-button";
 
 const navLinks = [
@@ -124,8 +125,17 @@ export function Navigation() {
               ))}
             </nav>
 
-            {/* CTA Button */}
-            <div className="hidden md:block">
+            {/* CTA Buttons */}
+            <div className="hidden md:flex items-center gap-3">
+              <MagneticButton strength={0.25}>
+                <Link
+                  href="/resume"
+                  className="inline-flex items-center gap-2 px-5 py-3 text-sm uppercase tracking-wider text-[#888] hover:text-[#e5e5e5] border border-white/8 hover:border-white/20 transition-all font-medium"
+                >
+                  <FileText size={14} />
+                  Resume
+                </Link>
+              </MagneticButton>
               <MagneticButton strength={0.3}>
                 <a
                   tabIndex={0}
@@ -182,6 +192,20 @@ export function Navigation() {
                     {link.name}
                   </motion.a>
                 ))}
+                <motion.div
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: navLinks.length * 0.1 }}
+                >
+                  <Link
+                    href="/resume"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                    className="flex items-center gap-3 py-4 text-3xl font-bold text-[#e5e5e5] hover:text-[#888] transition-colors border-b border-white/4"
+                  >
+                    <FileText size={28} />
+                    Resume
+                  </Link>
+                </motion.div>
               </div>
             </nav>
           </motion.div>
